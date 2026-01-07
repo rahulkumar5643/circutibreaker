@@ -12,7 +12,8 @@ public class CircuitController {
     //private static final String CIRCUIT_NAME = "myService";
     private static final String CircuitName = "myService";
 
-    @GetMapping("/greet"){
+    @GetMapping("/greet")
+    public String greetMsg(){
 
         return "All The Best For The Interview...";
     }

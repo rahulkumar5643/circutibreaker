@@ -11,6 +11,11 @@ public class CircuitController {
 
     //private static final String CIRCUIT_NAME = "myService";
     private static final String CircuitName = "myService";
+
+    @GetMapping("/greet"){
+
+        return "All The Best For The Interview...";
+    }
     @GetMapping("/data")
    // @CircuitBreaker(name = CIRCUIT_NAME, fallbackMethod = "getDataFromDb")
     @CircuitBreaker(name = CircuitName , fallbackMethod = "getDataFromDb")
